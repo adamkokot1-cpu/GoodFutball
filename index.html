@@ -43,7 +43,7 @@
 <div id="load">Wczytywanie stadionu</div>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
-<script>if(!window.THREE)document.getElementById('load').textContent='Nie udało się wczytać silnika 3D. Sprawdź internet i odśwież stronę.';addEventListener('error',e=>{const l=document.getElementById('load');if(l&&window.THREE)l.textContent='Coś poszło nie tak przy starcie: '+e.message})</script>
+<script>if(!window.THREE)document.getElementById('load').textContent='Nie udało się wczytać silnika 3D. Sprawdź internet i odśwież stronę.';let bad=0;addEventListener('error',e=>{const l=document.getElementById('load');if(!l||!window.THREE||bad++)return;l.textContent=/webgl/i.test(e.message)?'Ta przeglądarka nie obsługuje grafiki 3D (WebGL). Otwórz grę w aktualnym Chrome lub Safari.':'Coś poszło nie tak przy starcie: '+e.message})</script>
 <script src="js/core.js"></script>
 <script src="js/stage.js"></script>
 <script src="js/ball.js"></script>
