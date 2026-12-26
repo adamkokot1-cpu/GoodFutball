@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Cofka FC</title>
+<meta name="claude:search" content="Cofka FC to gra piłkarska 3D po polsku: mecze 11 na 11 z kamerą telewizyjną, sędzią, faulami, kartkami, spalonym, zmianami i karnymi. Gracz ustawia skład, formację i taktykę, gra ligę i puchar, a kondycja, kontuzje, pora dnia i pogoda zmieniają mecz. Są powtórki, komentarz, statystyki, cofanie czasu i osobny tryb szalony. Football, soccer game, symulator piłki nożnej, menedżer składu.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="stage"><canvas id="c"></canvas></div>
+
+<section class="scr" id="menu">
+ <header><strong>Cofka FC</strong><span id="coin"></span><button id="gear" aria-label="Ustawienia"></button></header>
+ <div class="sheet">
+  <div class="pick"><div id="mt"></div><button id="prev" aria-label="Poprzednia drużyna"></button><button id="next" aria-label="Następna drużyna"></button></div>
+  <div id="ms"></div>
+  <div class="qk"><button class="big" id="quick">Szybki mecz</button><button class="big w" id="duel">1 na 1</button></div>
+  <div id="mc"></div>
+ </div>
+</section>
+<nav id="tabs"><button id="tM"></button><button id="tR"></button><button id="tD"></button><button id="tK"></button></nav>
+<section class="scr" id="panel" hidden><div class="card" id="card"></div></section>
+
+<div id="mtoast" role="status" hidden></div>
+<div id="fl"></div>
+<div id="vhs" hidden><b id="vt"></b><i id="vb"></i></div>
+<div id="intro" hidden></div>
+<div id="sw"></div>
+<div id="hud" hidden>
+ <div id="bar"><span id="c0"></span><em id="a0"></em><span class="sc" id="s0">0</span><span class="sc" id="s1">0</span><em id="a1"></em><span id="c1"></span><span id="clk">0:00</span><span id="add" hidden></span></div>
+ <button id="pz" aria-label="Pauza"></button>
+ <button id="bN" aria-label="Zmień nastawienie"><span id="mtx"></span></button>
+ <div id="top"><div id="evt" hidden><span id="evn"></span><u id="evb"></u></div><div id="toast" hidden></div></div>
+ <div id="rep" hidden><b id="rpl"></b><small>Dotknij, żeby pominąć</small></div>
+ <div id="msg" hidden></div>
+ <div id="joy"><i id="jk"></i></div>
+ <div id="mid"><div class="pl" id="pm"><span id="pn"></span><i id="ps"></i><i id="pf"></i><i id="pw" hidden></i></div><canvas id="radar" width="340" height="222"></canvas><div class="pl r" id="po" hidden><span id="on"></span><i id="of"></i></div></div>
+ <div id="com" hidden></div>
+ <div id="lag" hidden></div>
+ <button class="act" id="bV"><u id="bvu"></u><span id="bvi"></span><span id="bvt"></span></button>
+ <button class="act" id="bM"><u id="bmu"></u><span id="bmi"></span></button>
+ <button class="act" id="bT"></button><button class="act" id="bL"></button><button class="act" id="bP"></button><button class="act" id="bS"></button>
+</div>
+<div id="load">Wczytywanie stadionu</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script>if(!window.THREE)document.getElementById('load').textContent='Nie udało się wczytać silnika 3D. Sprawdź internet i odśwież stronę.';addEventListener('error',e=>{const l=document.getElementById('load');if(l&&window.THREE)l.textContent='Coś poszło nie tak przy starcie: '+e.message})</script>
+<script src="js/core.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/ball.js"></script>
+<script src="js/player.js"></script>
+<script src="js/modes.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/match.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/link.js"></script>
+<script src="js/net.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/input.js"></script>
+<script src="js/main.js"></script>
+</body></html>
